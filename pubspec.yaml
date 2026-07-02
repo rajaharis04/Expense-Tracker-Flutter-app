@@ -1,0 +1,45 @@
+name: expense_tracker
+description: "A professional Expense Tracker application for managing income and expenses."
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.9.0
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # UI & Icons
+  cupertino_icons: ^1.0.8
+
+  # State Management
+  provider: ^6.1.2
+
+  # Local Database
+  sqflite: ^2.3.3+1
+  path: ^1.9.0
+
+  # Local Storage (for auth session)
+  shared_preferences: ^2.3.2
+
+  # Routing
+  go_router: ^14.2.0
+
+  # Date & Number Formatting
+  intl: ^0.19.0
+
+  # Unique IDs
+  uuid: ^4.4.2
+
+  # Charts
+  fl_chart: ^0.69.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+
+flutter:
+  uses-material-design: true
